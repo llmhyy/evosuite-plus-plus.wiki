@@ -9,3 +9,6 @@
 |DSE (Z3 Solver)	  |generateSuiteUsingDSE|DSE	                    |/           |Z3_SOLVER   |.../z3.exe     |
 |Hybrid Data Collector	  |generateTests	|EMPIRICAL_HYBRID_COLLECTOR |/           |/           |/              |
 |Learning-based Hybrid	  |generateTests	|LEARNING_BASED_HYBRID	    |/           |/           |/              |
+
+
+Hybrid Data Collector
