@@ -3,6 +3,8 @@ We can set breakpoints in org.evosuite.testcase.execution.ExecutionTracer
 
 - The class for instrumentation: org.evosuite.instrumentation.BytecodeInstrumentation
 
+- When running evosuite in Travis, we need to suppress log4j trace by setting the logback.xml file in src/test/resources.
+
 
 |Algorithm                |-Option	        |-Dstrategy	            |-Dalgorithm |
 |-------------------------|---------------------|---------------------------|------------|
