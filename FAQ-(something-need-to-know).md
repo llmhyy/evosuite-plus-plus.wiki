@@ -1,17 +1,11 @@
-- Properties.TIMEOUT allows us to debug the instrumented code, otherwise, eclipse debugger will stuck.
-We can set breakpoints in org.evosuite.testcase.execution.ExecutionTracer
+# Debugging Test Generation
+1. Timeout for running a test
+Properties.TIMEOUT allows us to debug the instrumented code, otherwise, eclipse debugger will stuck. We can set breakpoints in org.evosuite.testcase.execution.ExecutionTracer to check running details.
 
-- The class for instrumentation: org.evosuite.instrumentation.BytecodeInstrumentation
+2. The class for instrumentation: org.evosuite.instrumentation.BytecodeInstrumentation
 
-- When running evosuite in Travis, we need to suppress log4j trace by setting the logback.xml file in src/test/resources.
+# Dynamic Instrumentation
+It is common that we need to instrument more branches than expected. However, it is challenging to modify the bytecode of a Java class which have been loaded into JVM. Here, we support this function by creating new classloaders. Each time we require new instrumentation for certain class or method, we create a new classloader, and force evosuite++ to run test cases under this classloader. A typical example is we apply TestCaseLegitimizer (org.evosuite.testcase.synthesizer.TestCaseLegitimizer) to legitimize a test case so that its invoked target method is reachable.
 
-
-|Algorithm                |-Option	        |-Dstrategy	            |-Dalgorithm |
-|-------------------------|---------------------|---------------------------|------------|
-|Monotomic GA	          |generateSuite	|Evosuite	            |MONOTONIC_GA|
-|DynaMOSA	          |generateMOSuite	|MOSUITE	            |DynaMOSA    |
-|MOSA	                  |generateMOSuite 	|MOSUITE	            |MOSA        |
-|Random	                  |generateTests	|ONEBRANCH	            |random      |
-|DSE	                  |generateSuiteUsingDSE|DSE	                    |/           |
-|Hybrid Data Collector	  |generateTests	|EMPIRICAL_HYBRID_COLLECTOR |/           |
-|Learning-based Hybrid	  |generateTests	|LEARNING_BASED_HYBRID	    |/           |
+# Continuous Integration
+1. When running evosuite in Travis, we need to suppress log4j trace by setting the logback.xml file in src/test/resources.
