@@ -20,4 +20,29 @@ To be continued...
 To be continued...
 
 # Smart Object Construction
-To be continued...
+This feature allows evosuite++ to automatically generate a test template which is evolved specifically to cover certain branches.
+- Debugging a SF100 Java method.
+programmers can check SF100OverallTest.testBugExample() to add the project-id and method signature.
+```
+        @Test
+	public void testBugExample() {
+		String projectId = "83_xbus";
+		String[] targetMethods = new String[]{
+				"net.sf.xbus.protocol.xml.XBUSXMLMessage#synchronizeResponseFields(Lnet/sf/xbus/base/xbussystem/XBUSSystem;)V"
+				};
+		
+		int repeatTime = 1;
+		int budget = 100;
+		Long seed = null;
+		
+		String fitnessApproach = "branch";
+		
+		boolean aor = true;
+		CommonTestUtil.evoTestSingleMethod(projectId,  
+				targetMethods, fitnessApproach, repeatTime, budget, true, 
+				seed, aor, "generateMOSuite", "MOSUITE", "DynaMOSA");
+		
+		System.currentTimeMillis();
+	}
+```
+        
