@@ -15,3 +15,5 @@ If we would like to add (or just debug to apply) a new strategy, we should visit
 org.evosuite.TestSuiteGenerator.generateTestSuite(), and
 org.evosuite.TestSuiteGenerator.generateTests()
 
+For one-branch strategy (used for random strategy), the time (evolving) budget is set for each branch. 
+For example, if we have N branches to cover, and the time budget is set to 1 minute. Thus, the evolving takes N minutes.
