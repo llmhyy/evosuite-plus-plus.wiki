@@ -11,4 +11,7 @@
 |Learning-based Hybrid	  |generateTests	|LEARNING_BASED_HYBRID	    |/           |/           |/              |
 
 
-Hybrid Data Collector
+If we would like to add (or just debug to apply) a new strategy, we should visit the class/method: 
+org.evosuite.TestSuiteGenerator.generateTestSuite(), and
+org.evosuite.TestSuiteGenerator.generateTests()
+
