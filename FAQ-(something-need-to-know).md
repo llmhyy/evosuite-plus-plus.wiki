@@ -46,3 +46,42 @@ programmers can check SF100OverallTest.testBugExample() to add the project-id an
 	}
 ```
         
+//TODO for Aaron
+## Debugging Smart Object Construction
+We also provide a visualization facilities for debugging the object construction graph given branch. Given an example, as long as we set `ConstructionPathSynthesizer.debuggerFolder` as your customized address and the second parameter of `generateCode()` method to be true. An example is showed as follows:
+```
+        @Test
+	public void testConstructionException() throws ClassNotFoundException, RuntimeException {
+		
+//		Properties.RANDOM_SEED = 1599466414837l;
+		
+		setup();
+		
+		String projectId = "84_ifx-framework";
+		String className = "net.sourceforge.ifxfv3.beans.ChkOrdCanRs_TypeSequence2";
+		String methodName = "equals(Ljava/lang/Object;)Z";
+		int lineNumber = 97;
+		
+		String defaultClassPath = System.getProperty("java.class.path");
+		StringBuffer buffer = new StringBuffer();
+		List<String> classPaths = SFBenchmarkUtils.setupProjectProperties(projectId);
+		for(String classPath: classPaths) {			
+//			ClassPathHandler.getInstance().addElementToTargetProjectClassPath(classPath);
+			buffer.append(File.pathSeparator + classPath);
+		}
+		
+		String newPath = defaultClassPath + buffer.toString();
+		System.setProperty("java.class.path", newPath);
+		
+		Properties.TARGET_CLASS = className;
+		Properties.TARGET_METHOD = methodName;
+
+		ArrayList<Branch> rankedList = buildObjectConstructionGraph4SF100(classPaths);
+
+		Branch b = searchBranch(rankedList, lineNumber);
+		System.out.println(b);
+		ConstructionPathSynthesizer.debuggerFolder = "D:\\linyun\\test\\";
+		generateCode(b, true, false);
+	}
+```
+//Aaron todo finish the rest.
