@@ -15,13 +15,14 @@ Readers can check the commit `a2300be` for examples.
 1. When running evosuite in Travis, we need to suppress log4j trace by setting the logback.xml file in src/test/resources.
 2. In Evosuite++, we use JFX to visualize the debugging process, thus only oraclejdk8 is supported (not openjdk8) for maven compiling.
 
-# Addressing Flag Problem
+# Functions of Evosuite++
+## Addressing Flag Problem
 To be continued...
 
-# Smart Mutation
+## Smart Mutation
 To be continued...
 
-# Smart Object Construction
+## Smart Object Construction
 This feature allows evosuite++ to automatically generate a test template which is evolved specifically to cover certain branches.
 - Debugging a SF100 Java method.
 programmers can check SF100OverallTest.testBugExample() to add the project-id and method signature.
@@ -48,7 +49,8 @@ programmers can check SF100OverallTest.testBugExample() to add the project-id an
 	}
 ```
         
-## Debugging Smart Object Construction
+- Debugging Smart Object Construction.
+
 We also provide a visualization facilities for debugging the object construction graph given branch. Given an example, as long as we set `ConstructionPathSynthesizer.debuggerFolder` as your customized address and the second parameter of `generateCode()` method to be true. An example is showed as follows:
 ```
         @Test
