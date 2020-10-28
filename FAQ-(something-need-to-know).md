@@ -4,6 +4,9 @@ Properties.TIMEOUT allows us to debug the instrumented code, otherwise, eclipse 
 
 2. The class for instrumentation: org.evosuite.instrumentation.BytecodeInstrumentation
 
+# Permission of SUT (Software under Test)
+Some functions of the SUT are about GUI and audio. Evosuite (and Evosuite++) does not allow the SUT to have such permission by setting `MSecurityManager`. We can modify the code in `MSecurityManager` to allow more permissions for SUT.
+
 # Dynamic Instrumentation
 It is common that we need to instrument more branches than expected during runtime. However, it is challenging to modify the bytecode of a Java class which have been loaded into JVM. Here, we support this function by creating new classloaders. Each time we require new instrumentation for certain class or method, we create a new classloader, and force evosuite++ to run test cases under this classloader. A typical example is we apply TestCaseLegitimizer (org.evosuite.testcase.synthesizer.TestCaseLegitimizer) to legitimize a test case so that its invoked target method is reachable.
 
@@ -46,7 +49,6 @@ programmers can check SF100OverallTest.testBugExample() to add the project-id an
 	}
 ```
         
-//TODO for Aaron
 ## Debugging Smart Object Construction
 We also provide a visualization facilities for debugging the object construction graph given branch. Given an example, as long as we set `ConstructionPathSynthesizer.debuggerFolder` as your customized address and the second parameter of `generateCode()` method to be true. An example is showed as follows:
 ```
