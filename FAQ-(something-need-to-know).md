@@ -87,4 +87,16 @@ We also provide a visualization facilities for debugging the object construction
 		generateCode(b, true, false);
 	}
 ```
-//Aaron todo finish the rest.
+After running the above method, the debugger folder should contain a folder with the name of the branch analyzed, which is `I87 Branch 25 IFNE L97` in this example. This folder will contain text files of the test cases generated after each node, and multiple graph images which differ in the node that is highlighted. For example referring to the screenshot below, the `2-ChkOrdCanRs_TypeSequence2#equals#28.txt` file contains the initial test case generated after exploring the graph node with ID 28. The graph node with ID 28 is highlighted in the graph image `I87 Branch 25 IFNE L97#28.png`.
+
+![debug_folder_files](https://user-images.githubusercontent.com/40322372/97604634-ae597d80-1a48-11eb-80fb-f27765277b4f.png)
+
+To better visualize the changes to each test case at different stages, we provide a visualization tool that can be run by executing the JUnit test `StartVisualizer.startVisualizer()` in Evosuite. On start, you will be prompted to choose the test case text file that you would like to start visualizing as shown in the screenshot below. This test case text file should be in the debugger branch folder, which is `I87 Branch 25 IFNE L97` in this example.
+
+![visualizer_start](https://user-images.githubusercontent.com/40322372/97605833-178dc080-1a4a-11eb-8399-f0e7bbd7803c.png)
+
+We chose the first test case generated, `0-initial.txt`. This test case is displayed on the left, while the test case displayed on the right is the next test case mutated after exploring a certain node in the graph. This explored node has ID 28 which is highlighted in the graph at the bottom of the visualizer. You can use this visualizer to easily identify the differences Evoobj made to the test cases after exploring a node in the dataflow graph.
+
+![visualizer_first_testcase](https://user-images.githubusercontent.com/40322372/97606158-6fc4c280-1a4a-11eb-8203-5b1503313d7a.png)
+
+You can click the _Prev_ and _Next_ buttons on the top right to look at the previous or next test cases, which will cause the test cases and graph image displayed to be modified accordingly. The _File_ button on the top left allows you to manually pick another test case to visualize. Lastly, feel free to resize the various windows in the visualizer as the UI is responsive.
