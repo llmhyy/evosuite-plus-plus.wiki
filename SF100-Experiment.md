@@ -10,6 +10,26 @@ If any users is interested in extending their own filter, they need to
 - extend a case in `MethodFilterOption.getCorrespondingFilter()`, and
 - create an implementation for `IMethodFilter` interface.
 
+As a result, Evosuite++ will generate a text file containing all the methods meeting the requirement of the filter-condition.
+An example is used as follows:
+```
+#------------------------------------------------------------------------
+#Project=tullibee  -   1_tullibee
+#------------------------------------------------------------------------
+com.ib.client.EClientSocket#cancelHistoricalData(I)V
+com.ib.client.EClientSocket#cancelRealTimeBars(I)V
+...
+#------------------------------------------------------------------------
+#Project=a4j  -   2_a4j
+#------------------------------------------------------------------------
+net.kencochrane.a4j.beans.Authors#getAuthor(I)Ljava/lang/String;
+net.kencochrane.a4j.beans.BlendedSearch#setProductLine([Lnet/kencochrane/a4j/beans/ProductLine;)V
+...
+```
+
+# Run Batch Experiment with Script
+Readers can refer to [windows script example](/shell/experiments/SF100/evotest.bat) and [linux script example](/shell/experiments/SF100/evotest.sh) on how to take the target method list as an input to run batch experiment.
+
 # Experimental Projects and Their Required Platform
 Evosuite provides SF100 dataset as a standard benchmark to run experiment. 
 Readers can check https://www.evosuite.org/experimental-data/sf100/ for more details.
