@@ -28,7 +28,7 @@ net.kencochrane.a4j.beans.BlendedSearch#setProductLine([Lnet/kencochrane/a4j/bea
 ```
 
 # Run Batch Experiment with Script
-Readers can refer to [windows script example](./shell/experiments/SF100/evotest.bat) and [linux script example](./shell/experiments/SF100/evotest.sh) on how to take the target method list as an input to run batch experiment.
+Readers can refer to [windows script example](../shell/experiments/SF100/evotest.bat) and [linux script example](../shell/experiments/SF100/evotest.sh) on how to take the target method list as an input to run batch experiment.
 
 # Experimental Projects and Their Required Platform
 Evosuite provides SF100 dataset as a standard benchmark to run experiment. 
