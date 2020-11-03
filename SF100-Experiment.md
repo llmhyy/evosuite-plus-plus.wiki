@@ -30,7 +30,7 @@ net.kencochrane.a4j.beans.BlendedSearch#setProductLine([Lnet/kencochrane/a4j/bea
 # Run Batch Experiment with Script
 Readers can refer to [windows script example](../blob/master/shell/experiments/SF100/evotest.bat) and [linux script example](../blob/master/shell/experiments/SF100/evotest.sh) on how to take the target method list as an input to run batch experiment.
 
-## Expected Experiment Results
+## Run Experiment Results
 1.Use the maven command to package the source code into a jar package.`mvn clean source:jar install -DskipTests -Ppackage-jars -T 4`
 The result is in the folder `generate-jars`    
 2.Get targetMethodList.txt
