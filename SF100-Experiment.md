@@ -34,8 +34,7 @@ Readers can refer to [windows script example](../blob/master/shell/experiments/S
 1.Use the maven command to package the source code into a jar package.`mvn clean source:jar install -DskipTests -Ppackage-jars -T 4`
 The result is in the folder `generate-jars`    
 2.Get targetMethodList.txt
-By default, users just need to run `ListMethodsBatch.justRun()` in `shell` project.
-Readers can check Method Retrieval for more details.    
+By default, users just need to run `ListMethodsBatch.justRun()` in `shell` project. Readers can check Method Retrieval for more details.    
 3.We can change the seeding strategy parameters (e.g., -Ddynamic_pool and -Dprimitive_pool) and SBST strategy (e.g., -generateMOSuite -Dstrategy MOSUITE -Dalgorithm DYNAMOSA) in the shell script.  
 More details can be referred in [Runtime Configuration](https://github.com/llmhyy/evosuite-plus-plus/wiki/Runtime-Configurations)  
 4.The shall script has to be in the same directory as your target method txt file and the multiple SF100 project folders.
