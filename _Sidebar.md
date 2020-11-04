@@ -1,6 +1,6 @@
   * [Home](https://github.com/llmhyy/evosuite-plus-plus/wiki)
   * [Compilation](https://github.com/llmhyy/evosuite-plus-plus/wiki/Compile-Jar-Package)
-  * [Features](https://github.com/llmhyy/evosuite-plus-plus/wiki/Compile-Jar-Package)
+  * [Features](https://github.com/llmhyy/evosuite-plus-plus/wiki/Features)
   * Maintainance
     * [Instrumentation](https://github.com/llmhyy/evosuite-plus-plus/wiki/Instrumentation)
     * [Debugging](https://github.com/llmhyy/evosuite-plus-plus/wiki/Debugging)
