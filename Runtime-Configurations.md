@@ -21,5 +21,5 @@ For example, if we have N branches to cover, and the time budget is set to 1 min
 
 # Seed Strategies
 The seeding strategy is defined in `ConstantPoolManager`. Usually, Evosuite keeps two static constant pools and one dynamic constant pool. Literature shows that effective seeding strategy can effectively improve the branch coverage efficiency. Moreover, `ConstantPoolManager` allow the tool to generate *magic number* to cover some hard branches for SBST.
-- use dynamic costant pool: -Ddynamic_pool 0.5 (0.5 is the probability)
-- use static costant pool: -Dprimitive_pool 0.5 (0.5 is the probability)
+- only use dynamic costant pool: -Dprimitive_pool 1 -Ddynamic_pool 1 (the second 1 is the probability)
+- only use static costant pool: -Dprimitive_pool 1 -Ddynamic_pool 0 (0 is the probability)
