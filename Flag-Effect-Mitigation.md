@@ -1,1 +1,2 @@
-Flag Effect Mitigation
+## 1. Flag Problem and Flag Effect
+To be continued...
