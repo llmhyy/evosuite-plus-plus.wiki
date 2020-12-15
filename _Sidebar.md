@@ -1,6 +1,9 @@
   * [Home](https://github.com/llmhyy/evosuite-plus-plus/wiki)
   * [Compilation](https://github.com/llmhyy/evosuite-plus-plus/wiki/Compile-Jar-Package)
-  * [Features](https://github.com/llmhyy/evosuite-plus-plus/wiki/Features)
+  * Features
+    * [Flag Effect Mitigation](https://github.com/llmhyy/evosuite-plus-plus/wiki/Flag-Effect-Mitigation)
+    * [Smart Mutation](https://github.com/llmhyy/evosuite-plus-plus/wiki/Smart-Mutation)
+    * [Smart Object Construction](https://github.com/llmhyy/evosuite-plus-plus/wiki/Smart-Object-Construction)
   * Maintainance
     * [Instrumentation](https://github.com/llmhyy/evosuite-plus-plus/wiki/Instrumentation)
     * [Debugging](https://github.com/llmhyy/evosuite-plus-plus/wiki/Debugging)
