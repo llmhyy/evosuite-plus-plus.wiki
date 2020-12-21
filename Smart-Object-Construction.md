@@ -1,4 +1,3 @@
-## 3. Smart Object Construction
 This feature allows evosuite++ to automatically generate a test template which is evolved specifically to cover certain branches.
 - Debugging a SF100 Java method.
 programmers can check SF100OverallTest.testBugExample() to add the project-id and method signature.
