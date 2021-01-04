@@ -1,4 +1,11 @@
 This feature allows evosuite++ to automatically generate a test template which is evolved specifically to cover certain branches.
+
+- Enable/Disable Test Legitimization
+Test legitimization aims to make the called target method in synthesized test template executed. 
+Nevertheless, it is somehow expensive under certain circumstance.
+Thus, user can use `-Dtotal_legitimization_budget=0` to disable test legitimization.
+
+
 - Debugging a SF100 Java method.
 programmers can check SF100OverallTest.testBugExample() to add the project-id and method signature.
 ```
