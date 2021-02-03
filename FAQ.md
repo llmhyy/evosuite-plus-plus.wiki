@@ -4,4 +4,4 @@ A: We can check and debug `org.evosuite.executionmode.TestGeneration.generateTes
 
 2. How can we force Evosuite to reuse (or not reuse) existing variable when generating test case?
 
-A: //todo aaron
+A: We can modify the value of `Properties.PRIMITIVE_REUSE_PROBABILITY`. A value of 1 will force Evosuite to always reuse an existing variable, while a value of 0 will force Evosuite to not reuse any existing variables.
