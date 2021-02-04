@@ -4,6 +4,7 @@
     * [Flag Effect Mitigation](https://github.com/llmhyy/evosuite-plus-plus/wiki/Flag-Effect-Mitigation)
     * [Smart Mutation](https://github.com/llmhyy/evosuite-plus-plus/wiki/Smart-Mutation)
     * [Smart Object Construction](https://github.com/llmhyy/evosuite-plus-plus/wiki/Smart-Object-Construction)
+    * [Smart Seeding](https://github.com/llmhyy/evosuite-plus-plus/wiki/Smart-Seeding)
     * [Event Tracking](https://github.com/llmhyy/evosuite-plus-plus/wiki/Event-Tracking)
   * Maintainance
     * [Instrumentation](https://github.com/llmhyy/evosuite-plus-plus/wiki/Instrumentation)
