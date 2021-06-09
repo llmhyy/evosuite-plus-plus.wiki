@@ -14,3 +14,4 @@
     * [Runtime Configuration](https://github.com/llmhyy/evosuite-plus-plus/wiki/Runtime-Configurations)
     * [Writing a Method Filter](https://github.com/llmhyy/evosuite-plus-plus/wiki/Writing-a-Filter)
   * [FAQ](https://github.com/llmhyy/evosuite-plus-plus/wiki/FAQ)
+  * [Beginner's guide to working with Evosuite++](https://github.com/llmhyy/evosuite-plus-plus/wiki/Beginner's-guide-to-working-with-Evosuite-plus-plus)
