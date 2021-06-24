@@ -1,4 +1,8 @@
+
 The following are the steps that we use to run our batch experiments.
+
+### 0. Acquire target method list
+Acquire the target method list by running `ListMethodsBatch#justRun` with your desired method filter (for more information on how to write a method filter, see [here](https://github.com/llmhyy/evosuite-plus-plus/wiki/Writing-a-Filter)) and taking the target method list generated (typically found in `D:\linyun\git_space\SF100-clean\evoTest-reports`). You may want to further restrict the target method list by taking a random sample (this has to be done manually).
 
 ### 1. Modify Recorders
 Modify the Recorders in EvoSuite if required, to record the information you need. The two main Recorders used are:
@@ -74,4 +78,7 @@ Each text file should have approximately (# methods / # scripts for each experim
 Run one script per tmux window. If successful, there should be a `Progress` and `Complete` bar in each window to show the progress for the current running method.
 
 ### 11. Merge all results
-Transfer all the result folders back to your local system. Run `merge-results.py` in the same directory as the result folders.
+Transfer all the result folders back to your local system. Run `merge-results.py` in the same directory as the result folders. This will create Excel files for each approach (named `all-<your approach name>.xlsx`) as well as an Excel file containing averages for each approach (named `merged_results.xlsx`).
+
+### 12. Interpret results
+The `all-<your approach name>.xlsx` files contain statistics for each iteration, as well as averages of these statistics at the rightmost columns. It may be the case that some cells are empty due to errors during execution - these entries will not be included in the averages. Typical approaches to interpreting the results include analysing the execution time and initialisation overhead to see if the timings are reasonable, or looking at the missing branches for debugging purposes.
