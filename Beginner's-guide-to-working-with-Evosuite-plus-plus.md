@@ -1,3 +1,4 @@
+
 # Introduction
 This page will aim to cover:
  1. A brief overview of how Evosuite++ works.
@@ -101,3 +102,18 @@ public void testCascadeCall() {
 ```
 Here, the custom class is `ObjectExample`, which can be found in `feature.objectconstruction.testgeneration.example`. The target method is `ObjectExample#test`, as specified in the `methodName` variable. The debugging procedures follow as in the previous section.
 
+## Adding data to Evosuite++ output
+### Adding your data collection code
+In some cases you will want to alter the output of the Evosuite++ execution to track metrics, obtain data, etc. The relevant method calls are as follows:
+* ... (EvoSuite invocation, irrelevant)
+	* `org.evosuite.rmi.service.ClientNodeImpl#startNewSearch`
+		* `org.evosuite.TestSuiteGenerator#generateTestSuite`
+			* `org.evosuite.TestSuiteGenerator#generateTests`
+				* `org.evosuite.strategy.MOSuiteStrategy#generateTests`
+				    * `org.evosuite.ga.metaheuristics.GeneticAlgorithm#generateSolution`
+				    * `org.evosuite.ga.metaheuristics.GeneticAlgorithm#getBestIndividual` 
+
+Hence, to add new logic (and store data), relevant code (of your choice) should be inserted in the `generateSolution` and `getBestIndividual` methods of your chosen genetic algorithm extending `GeneticAlgorithm`.  It should be noted that Evosuite++ operates on a master-client architecture where the client process does the test generation and sends the results back to the master, hence any new data structures used should be serialisable (i.e. `implements java.io.Serializable`).
+
+### Working with the data collected
+There are too many methods that deal with Evosuite++ execution to trace each one, but most of them call `org.evosuite.EvoSuite#parseCommandLine`. We shall assume that your chosen method does so too. This method (typically) returns a `List<List<TestGenerationResult>>`, where your new data structure should be embedded in `TestGenerationResult` (well, some implementation of it). Thus by retrieving your data collection object in your chosen method, you can work with the data collected.
