@@ -10,9 +10,12 @@
     * [Instrumentation](https://github.com/llmhyy/evosuite-plus-plus/wiki/Instrumentation)
     * [Debugging](https://github.com/llmhyy/evosuite-plus-plus/wiki/Debugging)
     * [CI](https://github.com/llmhyy/evosuite-plus-plus/wiki/Continuous-Integration)
+  * Extension
+    * [Beginner's guide to working with Evosuite++](https://github.com/llmhyy/evosuite-plus-plus/wiki/Beginner's-guide-to-working-with-Evosuite-plus-plus)
+    * [Adding new output variables](https://github.com/llmhyy/evosuite-plus-plus/wiki/Adding-new-output-variables)
   * [Experiment](https://github.com/llmhyy/evosuite-plus-plus/wiki/SF100-Experiment)
     * [Runtime Configuration](https://github.com/llmhyy/evosuite-plus-plus/wiki/Runtime-Configurations)
     * [Writing a Method Filter](https://github.com/llmhyy/evosuite-plus-plus/wiki/Writing-a-Filter)
     * [Running Experiments](https://github.com/llmhyy/evosuite-plus-plus/wiki/Running-Experiment)
   * [FAQ](https://github.com/llmhyy/evosuite-plus-plus/wiki/FAQ)
-  * [Beginner's guide to working with Evosuite++](https://github.com/llmhyy/evosuite-plus-plus/wiki/Beginner's-guide-to-working-with-Evosuite-plus-plus)
+  
