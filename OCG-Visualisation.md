@@ -27,3 +27,14 @@ with each node itself (stored as a `SimpleDepVariableWrapper`) containing
 * A list of child nodes
 
 For more detailed information, you may want to look at the classes themselves.
+
+# OCG Visualization Tool
+Configuration：
+* Import from an existing maven file
+* Delete the error file in the build path, and then add `annotations.jar` and `jsr305.jar` from the `OCGVisualizationTool\Source\jhotdraw7\lib` path
+
+Run steps:
+* Run `main.java.OCGVisualizationTool.drawGraphPanelSample`
+* Open the corresponding JSON file through `file->open`
+* The PREVIOUS and NEXT buttons are used to traverse the nodes.
+* The OCG panel uses a grid layout. For each node, the node connected on the left is the parent node, and the node connected on the right is the child node. The TestCase panel displays the test case corresponding to the current node.
