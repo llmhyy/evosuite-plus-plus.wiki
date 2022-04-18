@@ -25,7 +25,7 @@ bytecodeAnalyzer.retrieveCFGGenerator().registerCFGs();
 
 The java class will be registered, however, the branches will not be registered.
 
-## 4. Why the EvoSuite process does not stop when we invoke the EvoSuite API in Java
+## 5. Why the EvoSuite process does not stop when we invoke the EvoSuite API in Java
 It could be a bug, we will further investigate this issue.
 For now, there are two solutions for this.
 First, we can use JUnit method as the entry method, the problem can disappear.
