@@ -13,7 +13,7 @@ Evosuite++ aims to generate unit test cases for methods to maximise branch cover
 \<TBD\>
 
 ## How to look into the workings of Evosuite++
-One way to go about it is by looking at `feature.objectconstruction.testgeneration.testcase.SF100OverallTest` under `evosuite-shell`. This class provides an example of how to run Evosuite++ in the EvoObj configuration on a target method in some project in the SF100 benchmark dataset. Below is an example of the relevant code:
+One way to go about it is by looking at `feature.objectconstruction.testgeneration.testcase.SF100OverallTest` under `evosuite-shell` (for a closer look at how EvoObj generates seed test cases, see `feature.objectconstruction.testgeneration.testcase.ProjectGapGraphBasedCodeGenerationTest`). This class provides an example of how to run Evosuite++ in the EvoObj configuration on a target method in some project in the SF100 benchmark dataset. Below is an example of the relevant code:
 
 ```
 @Before
@@ -113,7 +113,10 @@ In some cases you will want to alter the output of the Evosuite++ execution to t
 				    * `org.evosuite.ga.metaheuristics.GeneticAlgorithm#generateSolution`
 				    * `org.evosuite.ga.metaheuristics.GeneticAlgorithm#getBestIndividual` 
 
-Hence, to add new logic (and store data), relevant code (of your choice) should be inserted in the `generateSolution` and `getBestIndividual` methods of your chosen genetic algorithm extending `GeneticAlgorithm`.  It should be noted that Evosuite++ operates on a master-client architecture where the client process does the test generation and sends the results back to the master, hence any new data structures used should be serialisable (i.e. `implements java.io.Serializable`).
+Hence, to add new logic (and store data), relevant code (of your choice) should be inserted in the `generateSolution` and `getBestIndividual` methods of your chosen genetic algorithm extending `GeneticAlgorithm`.  It should be noted that Evosuite++ operates on a master-client architecture where the client process does the test generation and sends the results back to the master, hence any new data structures used should be serialisable.
 
 ### Working with the data collected
 There are too many methods that deal with Evosuite++ execution to trace each one, but most of them call `org.evosuite.EvoSuite#parseCommandLine`. We shall assume that your chosen method does so too. This method (typically) returns a `List<List<TestGenerationResult>>`, where your new data structure should be embedded in `TestGenerationResult` (well, some implementation of it). Thus by retrieving your data collection object in your chosen method, you can work with the data collected.
+
+### EvoObj-specific architecture
+For a closer look at EvoObj specific architecture, see `org.evosuite.testcase.synthesizer.ConstructionPathSynthesizer` and its extensions. This class handles the generation of the seed test case for OOP code. `org.evosuite.testcase.factories.RandomLengthTestFactory` also serves to provide test cases generated in this manner (see `org.evosuite.testcase.factories.RandomLengthTestFactory.getRandomTestCase(int)`).
