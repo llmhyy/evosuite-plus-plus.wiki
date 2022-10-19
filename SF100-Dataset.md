@@ -24,4 +24,5 @@ The dataset follows structure as
 ----3_jigen (folder)
 
 Moreover, the user needs to pay attention to the evosuite-files/evosuite.properties. 
-The path separator is different in Linux and Windows system.
+The path separator is different in Linux and Windows system. 
+The user can run `evosuite.shell.experiment.EvoTestTool.testRunUpdateFile()` to update the file separator in the corresponding operation system.
