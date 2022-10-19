@@ -1,12 +1,25 @@
 This feature allows evosuite++ to automatically generate a test template which is evolved specifically to cover certain branches.
 
+- An Example to Compare EvoObj and EvoSuite
+
+You can go to the test case `feature.objectconstruction.testgeneration.testcase.ProjectOverallTest.testBasicRulesObj()`. 
+This is a test case for evaluating how EvoObj is different from EvoSuite on the target method `feature.objectconstruction.testgeneration.example.graphcontruction.BasicRules.checkRules.BasicRules`.
+You can set the variable `aor` (i.e., short for apply_object_rule) to be `true` to enable EvoObj function, 
+while set `aor` to be `false` to disable EvoObj function.
+
+In this example, EvoObj can construct a template with initial coverage of about 30%. 
+In contrast, EvoSuite can only achieve an initial coverage of about 3%.
+
+
 - Enable/Disable Test Legitimization
+
 Test legitimization aims to make the called target method in synthesized test template executed. 
 Nevertheless, it is somehow expensive under certain circumstance.
 Thus, user can use `-Dtotal_legitimization_budget=0` to disable test legitimization.
 
 
 - Debugging a SF100 Java method.
+
 programmers can check SF100OverallTest.testBugExample() to add the project-id and method signature.
 ```
         @Test
