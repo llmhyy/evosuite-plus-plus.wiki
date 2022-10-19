@@ -12,3 +12,16 @@ As for how to specify a testing strategy can be referred in [Configuration Wiki]
 
 # Configuration
 User need to specify the path of SF100 Dataset in `evosuite.shell.experiment.SFConfiguration`.
+
+The dataset follows structure as
+
+---root folder
+
+----1_tullibee (folder)
+
+----2_a4j (folder)
+
+----3_jigen (folder)
+
+Moreover, the user needs to pay attention to the evosuite-files/evosuite.properties. 
+The path separator is different in Linux and Windows system.
